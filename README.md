@@ -1,11 +1,11 @@
+<div align="center">
+
+[![English](https://img.shields.io/badge/English-1f6feb?style=for-the-badge&logo=googletranslate&logoColor=white)](README.md)
+[![Bahasa Indonesia](https://img.shields.io/badge/Bahasa_Indonesia-30363d?style=for-the-badge&logo=googletranslate&logoColor=white)](README.id.md)
+
+</div>
+
 # 👋 Hi, I'm Ridho Hidayat
-
-> 🌍 Click to choose your language / Klik untuk memilih bahasa
-
-<details open>
-<summary><b>🇬🇧 English</b></summary>
-
-<br>
 
 💻 I'm a **Full-Stack Developer** passionate about building modern, scalable, and user-friendly applications.
 
@@ -13,23 +13,5 @@
 
 🤝 Always open to learning, collaborating, and building innovative projects.
 
-📫 **Email:** rdho.hdyat@gmail.com
+📫 **Email:** rdho.hdyat@gmail.com<br>
 🌐 **Portfolio:** [haloridho.my.id](https://haloridho.my.id)
-
-</details>
-
-<details>
-<summary><b>🇮🇩 Bahasa Indonesia</b></summary>
-
-<br>
-
-💻 Saya seorang **Full-Stack Developer** yang tertarik membangun aplikasi modern, scalable, dan mudah digunakan.
-
-🚀 Memiliki minat dalam **Web Development**, **Software Engineering**, dan **Artificial Intelligence**. Teknologi yang saya gunakan meliputi JavaScript, React.js, Next.js, Laravel, dan .NET.
-
-🤝 Selalu terbuka untuk belajar, berkolaborasi, dan membangun proyek inovatif.
-
-📫 **Email:** rdho.hdyat@gmail.com
-🌐 **Portfolio:** [haloridho.my.id](https://haloridho.my.id)
-
-</details>
