@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ridho Hidayat
 
 <details name="lang" open>
-<summary><img src="https://img.shields.io/badge/English-1f6feb?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English"></summary>
+<summary><kbd>&nbsp;🌐 English&nbsp;</kbd></summary>
 
 <br>
 
@@ -17,7 +17,7 @@
 </details>
 
 <details name="lang">
-<summary><img src="https://img.shields.io/badge/Bahasa_Indonesia-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Bahasa Indonesia"></summary>
+<summary><kbd>&nbsp;🌐 Bahasa Indonesia&nbsp;</kbd></summary>
 
 <br>
 
