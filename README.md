@@ -1,9 +1,35 @@
-👋 Hi, I'm Ridho Hidayat
+# 👋 Hi, I'm Ridho Hidayat
 
-👀 I'm interested in exploring the endless possibilities of web development, diving deep into JavaScript, and experimenting with various frameworks and libraries.
+> 🌍 Click to choose your language / Klik untuk memilih bahasa
 
-💞️ I'm looking to collaborate on exciting web projects that push the boundaries of creativity and innovation. Whether it's building interactive web applications or contributing to open-source projects, count me in!
+<details open>
+<summary><b>🇬🇧 English</b></summary>
 
-📫 You can reach me via email at [rdho.hdyat@gmail.com]
+<br>
 
-😄 Pronouns: He/Him
+💻 I'm a **Full-Stack Developer** passionate about building modern, scalable, and user-friendly applications.
+
+🚀 Interested in **Web Development**, **Software Engineering**, and **Artificial Intelligence**. My tech stack includes JavaScript, React.js, Next.js, Laravel, and .NET.
+
+🤝 Always open to learning, collaborating, and building innovative projects.
+
+📫 **Email:** rdho.hdyat@gmail.com
+🌐 **Portfolio:** [haloridho.my.id](https://haloridho.my.id)
+
+</details>
+
+<details>
+<summary><b>🇮🇩 Bahasa Indonesia</b></summary>
+
+<br>
+
+💻 Saya seorang **Full-Stack Developer** yang tertarik membangun aplikasi modern, scalable, dan mudah digunakan.
+
+🚀 Memiliki minat dalam **Web Development**, **Software Engineering**, dan **Artificial Intelligence**. Teknologi yang saya gunakan meliputi JavaScript, React.js, Next.js, Laravel, dan .NET.
+
+🤝 Selalu terbuka untuk belajar, berkolaborasi, dan membangun proyek inovatif.
+
+📫 **Email:** rdho.hdyat@gmail.com
+🌐 **Portfolio:** [haloridho.my.id](https://haloridho.my.id)
+
+</details>
