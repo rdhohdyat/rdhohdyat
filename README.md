@@ -5,7 +5,7 @@
 
 <br>
 
-💻 I'm a **Full-Stack Web Developer** focused on **Laravel** and **React**, building modern, scalable, and user-friendly applications.
+💻 I'm a **Full-Stack Web Developer** focused on **Laravel** and **TypeScript**, building modern, scalable, and user-friendly applications.
 
 🚀 Interested in **Web Development**, **Software Engineering**, and **Artificial Intelligence**.
 
@@ -21,7 +21,7 @@
 
 <br>
 
-💻 Saya seorang **Full-Stack Web Developer** yang berfokus pada **Laravel** dan **React**, membangun aplikasi modern, scalable, dan mudah digunakan.
+💻 Saya seorang **Full-Stack Web Developer** yang berfokus pada **Laravel** dan **TypeScript**, membangun aplikasi modern, scalable, dan mudah digunakan.
 
 🚀 Memiliki minat dalam **Web Development**, **Software Engineering**, dan **Artificial Intelligence**.
 
